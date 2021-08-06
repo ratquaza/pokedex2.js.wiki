@@ -1,0 +1,25 @@
+# Pokemon Dcumentation
+
+## Properties
+
+`name` - Display name of the Pokemon (e.g. "Mr. Mime").
+
+`id` - The Pokemon's Pokedex ID.
+
+`generation` - The Pokemon's originating Generation.
+
+`isDefault` - Whether the Pokemon is the default form for the species.
+
+`isBaby` - Whether the Pokemon is a baby or not.
+
+`arctype` - The [Arctype](https://github.com/ratquaza/pokedex2.js/wiki/Arctype-Enum) of the Pokemon.
+
+## Methods
+
+`getSprite(bool front = true, bool female = false, bool shiny = false)` - Returns the sprite that matches the criteria. If the Pokemon has no gender differences, the Male sprites will be returned.
+
+`getForms()` - Returns a `{name: string, form: Pokemon}[]`. Returns an empty array on Pokemon with no forms, or Pokemon that are not the default form.
+
+`getEvolutions()` - Returns a `string[]`. Returns an empty array on Pokemon with no evolutions, or Pokemon that are not the default form.
+
+`getTyping()` - Returns a `Type[]` of all the Type's the current Pokemon is.
