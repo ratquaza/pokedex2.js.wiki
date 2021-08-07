@@ -18,6 +18,8 @@
 
 `getSprite(bool front = true, bool female = false, bool shiny = false)` - Returns the sprite that matches the criteria. If the Pokemon has no gender differences, the Male sprites will be returned.
 
+`getBoxSprite(bool shiny = true)` - Returns the box sprite that matches the criteria.
+
 `getForms()` - Returns a `{name: string, form: Pokemon}[]`. Returns an empty array on Pokemon with no forms, or Pokemon that are not the default form.
 
 `getEvolutions()` - Returns a `string[]`. Returns an empty array on Pokemon with no evolutions, or Pokemon that are not the default form.
