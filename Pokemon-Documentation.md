@@ -8,6 +8,12 @@
 
 `generation` - The Pokemon's originating Generation.
 
+`_internalPokemonName` - The internal name of the Pokemon (e.g. "mr-mime-galar").
+
+`_internalSpeciesName` - The internal name of the Pokemon as a species (e.g. "mr-mime").
+
+`_apiID` - The internal ID of the Pokemon in PokeAPI's database. For base forms/default forms, this ID corresponds to the Pokedex ID.
+
 `isDefault` - Whether the Pokemon is the default form for the species.
 
 `isBaby` - Whether the Pokemon is a baby or not.
