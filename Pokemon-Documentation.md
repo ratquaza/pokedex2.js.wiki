@@ -26,7 +26,7 @@
 
 `getBoxSprite(bool shiny = true)` - Returns the box sprite that matches the criteria.
 
-`getForms()` - Returns a `{name: string, form: Pokemon}[]`. Returns an empty array on Pokemon with no forms, or Pokemon that are not the default form.
+`getForms()` - Returns a `string[]` of all forms by names except for the current Pokemon form that can be retrieved with the Pokedex. Returns an empty array for Pokemon with no forms.
 
 `getEvolutions()` - Returns a `string[]`. Returns an empty array on Pokemon with no evolutions, or Pokemon that are not the default form.
 
