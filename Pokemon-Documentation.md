@@ -20,6 +20,11 @@
 
 `arctype` - The [Arctype](https://github.com/ratquaza/pokedex2.js/wiki/Arctype-Enum) of the Pokemon.
 
+`formtype` - The [FormType](https://github.com/ratquaza/pokedex2.js/wiki/FormType-Enum) of the Pokemon.
+
+`regional` - The [Regional](https://github.com/ratquaza/pokedex2.js/wiki/Regional-Enum) form of the Pokemon.
+
+
 ## Methods
 
 `getSprite(bool front = true, bool female = false, bool shiny = false)` - Returns the sprite that matches the criteria. If the Pokemon has no gender differences, the Male sprites will be returned.
