@@ -1,6 +1,4 @@
-# Pokemon Dcumentation
-
-## Properties
+# Properties
 
 `displayName` - Display name of the Pokemon (e.g. "Mr. Mime").
 
@@ -24,7 +22,7 @@
 
 `regional` - The [Regional](https://github.com/ratquaza/pokedex2.js/wiki/Regional-Enum) form of the Pokemon.
 
-## Methods
+# Methods
 
 `getSprite(bool front = true, bool female = false, bool shiny = false)` - Returns the sprite that matches the criteria. If the Pokemon has no gender differences, the Male sprites will be returned.
 
