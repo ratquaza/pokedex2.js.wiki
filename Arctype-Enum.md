@@ -1,5 +1,3 @@
-# Arctype Enum
-
 `Normal` - "Normal" Pokemon, is not a Legendary or Mythical or Ultrabeast.
 
 `Mythical` - Mythical Pokemon.
