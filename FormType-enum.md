@@ -1,5 +1,3 @@
-# FormType Enum
-
 `Default` - Default form.
 
 `Mega` - Mega form.
