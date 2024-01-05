@@ -1,35 +1,31 @@
 # Properties
 
-`displayName` - Display name of the Pokemon (e.g. "Mr. Mime").
+`name: string` - Name of the Pokémon, used internally.
 
-`ID` - The Pokemon's Pokedex ID.
+`displayName: string` - Display name of the Pokémon (e.g. "Mr. Mime").
 
-`generation` - The Pokemon's originating Generation.
+`species: string` - The Pokémon's species.
 
-`pokemonName` - The internal name of the Pokemon (e.g. "mr-mime-galar").
+`generation: number` - The Pokémon's originating Generation.
 
-`speciesName` - The internal name of the Pokemon as a species (e.g. "mr-mime").
+`index: number` - The species Pokedex ID.
 
-`internalID` - The internal ID of the Pokemon in PokeAPI's database. For base forms/default forms, this ID corresponds to the Pokedex ID.
+`apiIndex: number` - The internal ID of the Pokémon in PokeAPI's database. 
 
-`default` - Whether the Pokemon is the default form for the species.
+`baby: boolean` - Whether the Pokémon is a baby or not.
 
-`baby` - Whether the Pokemon is a baby or not.
+`arctype: Arctype` - The [Arctype](https://github.com/ratquaza/pokedex2.js/wiki/Arctype-Enum) of the Pokémon.
 
-`arctype` - The [Arctype](https://github.com/ratquaza/pokedex2.js/wiki/Arctype-Enum) of the Pokemon.
+`formtype: FormType` - The [FormType](https://github.com/ratquaza/pokedex2.js/wiki/FormType-Enum) of the Pokémon.
 
-`formtype` - The [FormType](https://github.com/ratquaza/pokedex2.js/wiki/FormType-Enum) of the Pokemon.
+`regional: Regional` - The [Regional](https://github.com/ratquaza/pokedex2.js/wiki/Regional-Enum) form of the Pokémon.
 
-`regional` - The [Regional](https://github.com/ratquaza/pokedex2.js/wiki/Regional-Enum) form of the Pokemon.
+`types: string[]` - The Pokémon's [Typings](https://pokemondb.net/type).
+
+`forms: string[]` - All the Pokémon's different forms.
+
+`eovlutions: string[]` All of the evolutions available to the species.
 
 # Methods
 
 `getSprite(bool front = true, bool female = false, bool shiny = false)` - Returns the sprite that matches the criteria. If the Pokemon has no gender differences, the Male sprites will be returned.
-
-`getBoxSprite(bool shiny = true)` - Returns the box sprite that matches the criteria.
-
-`getForms()` - Returns a `string[]` of all forms by names except for the current Pokemon form that can be retrieved with the Pokedex. Returns an empty array for Pokemon with no forms.
-
-`getEvolutions()` - Returns a `string[]`. Returns an empty array on Pokemon with no evolutions, or Pokemon that are not the default form.
-
-`getTypes()` - Returns a `Type[]` of all the Type's the current Pokemon is.
