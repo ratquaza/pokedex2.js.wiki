@@ -28,4 +28,4 @@
 
 # Methods
 
-`getSprite(bool front = true, bool female = false, bool shiny = false)` - Returns the sprite that matches the criteria. If the Pokemon has no gender differences, the Male sprites will be returned.
+`getSprite(front: boolean = true, female: boolean = false, shiny: boolean = false): string?` - Returns the sprite that matches the criteria, or `undefined`.
