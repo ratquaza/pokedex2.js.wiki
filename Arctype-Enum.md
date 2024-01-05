@@ -1,9 +1,9 @@
-`Normal` - "Normal" Pokemon, is not a Legendary or Mythical or Ultrabeast.
+`Normal` - "Normal" Pokémon.
 
-`Mythical` - Mythical Pokemon.
+`Mythical` - Mythical Pokémon.
 
-`Legendary` - Legendary Pokemon.
+`Legendary` - Legendary Pokémon.
 
-**Note that a Pokemon like Mew, for example, is considered Mythical and not a Legendary, they are separate groupings.**
+`Ultrabeast` - Ultrabeast Pokémon. 
 
-`Ultrabeast` - Ultrabeast Pokemon. 
+`Paradox` - Paradox Pokémon.
