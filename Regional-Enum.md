@@ -1,5 +1,9 @@
-`Standard` - The default regional variant
+`None` - No regional variant
 
-`Alolan` - The Alolan variant
+`Alola` - Alolan variant
 
-`Galarian` - The Galarian variant
+`Galar` - Galarian variant
+
+`Hisui` - Hisuian variant
+
+`Paldea` - Paldean variant
