@@ -1,9 +1,9 @@
-`Default` - Default form.
+FormType.Default - Default form.
 
-`Mega` - Mega form.
+FormType.Mega - Mega form.
 
-`Primal` - Primal FORM.
+FormType.Primal - Primal form.
 
-`GMax` - Gigantamax Form.
+FormType.GMax - Gigantamax form.
 
-`Other` - Other forms that are not the default.
+FormType.Other - Other forms that are not the default.
