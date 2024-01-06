@@ -1,9 +1,9 @@
-`None` - No regional variant
+`Regional.None` - No regional variant
 
-`Alola` - Alolan variant
+`Regional.Alola` - Alolan variant
 
-`Galar` - Galarian variant
+`Regional.Galar` - Galarian variant
 
-`Hisui` - Hisuian variant
+`Regional.Hisui` - Hisuian variant
 
-`Paldea` - Paldean variant
+`Regional.Paldea` - Paldean variant
