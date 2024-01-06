@@ -1,9 +1,9 @@
-`Normal` - "Normal" Pokémon.
+`Arctype.Normal` - "Normal" Pokémon.
 
-`Mythical` - Mythical Pokémon.
+`Arctype.Mythical` - Mythical Pokémon.
 
-`Legendary` - Legendary Pokémon.
+`Arctype.Legendary` - Legendary Pokémon.
 
-`Ultrabeast` - Ultrabeast Pokémon. 
+`Arctype.Ultrabeast` - Ultrabeast Pokémon.
 
-`Paradox` - Paradox Pokémon.
+`Arctype.Paradox` - Paradox Pokémon.
